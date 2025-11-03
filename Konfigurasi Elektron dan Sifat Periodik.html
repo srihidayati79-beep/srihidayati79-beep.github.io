@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="id" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sifat Periodik Atom</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        .atom-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .electron-orbit {
+            animation: rotate 3s linear infinite;
+        }
+        
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.5s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+    </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full font-sans">
+  <div class="min-h-full"><!-- Header -->
+   <header class="gradient-bg text-white py-12">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+     <h1 id="main-title" class="text-4xl md:text-5xl font-bold mb-4">Sifat Periodik Atom</h1>
+     <p id="subtitle" class="text-xl md:text-2xl opacity-90 mb-6">Memahami Hubungan Konfigurasi Elektron dengan Sifat Atom</p>
+     <p id="intro-text" class="text-lg opacity-80 max-w-3xl mx-auto">Jelajahi bagaimana konfigurasi elektron mempengaruhi jari-jari atom, elektronegativitas, energi ionisasi, dan sifat periodik lainnya</p>
+    </div>
+   </header><!-- Navigation -->
+   <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6">
+     <div class="flex justify-center space-x-8 py-4"><button onclick="showSection('konfigurasi')" class="nav-btn px-4 py-2 rounded-lg font-medium transition-all duration-300 bg-blue-100 text-blue-700">Konfigurasi Elektron</button> <button onclick="showSection('jari-jari')" class="nav-btn px-4 py-2 rounded-lg font-medium transition-all duration-300 hover:bg-gray-100">Jari-jari Atom</button> <button onclick="showSection('elektronegativitas')" class="nav-btn px-4 py-2 rounded-lg font-medium transition-all duration-300 hover:bg-gray-100">Elektronegativitas</button> <button onclick="showSection('energi-ionisasi')" class="nav-btn px-4 py-2 rounded-lg font-medium transition-all duration-300 hover:bg-gray-100">Energi Ionisasi</button> <button onclick="showSection('hubungan')" class="nav-btn px-4 py-2 rounded-lg font-medium transition-all duration-300 hover:bg-gray-100">Hubungan Sifat</button> <button onclick="showSection('penugasan')" class="nav-btn px-4 py-2 rounded-lg font-medium transition-all duration-300 hover:bg-gray-100">Penugasan</button>
+     </div>
+    </div>
+   </nav><!-- Main Content -->
+   <main class="max-w-6xl mx-auto px-6 py-8"><!-- Konfigurasi Elektron Section -->
+    <section id="konfigurasi" class="content-section">
+     <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+      <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center"><span class="text-4xl mr-3">⚛️</span> Konfigurasi Elektron</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+       <div>
+        <h3 class="text-xl font-semibold text-gray-700 mb-4">Pengertian</h3>
+        <p class="text-gray-600 mb-4">Konfigurasi elektron adalah susunan elektron dalam orbital-orbital atom. Elektron mengisi orbital mulai dari tingkat energi terendah ke tertinggi sesuai dengan prinsip Aufbau.</p>
+        <h3 class="text-xl font-semibold text-gray-700 mb-4">Aturan Pengisian</h3>
+        <ul class="list-disc list-inside text-gray-600 space-y-2">
+         <li><strong>Prinsip Aufbau:</strong> Elektron mengisi orbital dari energi rendah ke tinggi</li>
+         <li><strong>Aturan Hund:</strong> Elektron mengisi orbital tunggal terlebih dahulu</li>
+         <li><strong>Prinsip Pauli:</strong> Maksimal 2 elektron per orbital dengan spin berlawanan</li>
+        </ul>
+       </div>
+       <div class="flex justify-center items-center">
+        <div class="relative w-64 h-64"><!-- Atom Visualization -->
+         <div class="absolute inset-0 flex items-center justify-center">
+          <div class="w-8 h-8 bg-red-500 rounded-full atom-animation"></div>
+         </div><!-- Electron Orbits -->
+         <div class="absolute inset-0 border-2 border-blue-300 rounded-full electron-orbit opacity-60"></div>
+         <div class="absolute inset-4 border-2 border-green-300 rounded-full electron-orbit opacity-60" style="animation-delay: -1s;"></div>
+         <div class="absolute inset-8 border-2 border-purple-300 rounded-full electron-orbit opacity-60" style="animation-delay: -2s;"></div><!-- Electrons -->
+         <div class="absolute top-0 left-1/2 w-3 h-3 bg-blue-500 rounded-full transform -translate-x-1/2"></div>
+         <div class="absolute bottom-0 left-1/2 w-3 h-3 bg-green-500 rounded-full transform -translate-x-1/2"></div>
+         <div class="absolute left-0 top-1/2 w-3 h-3 bg-purple-500 rounded-full transform -translate-y-1/2"></div>
+         <div class="absolute right-0 top-1/2 w-3 h-3 bg-yellow-500 rounded-full transform -translate-y-1/2"></div>
+        </div>
+       </div>
+      </div><!-- Interactive Example -->
+      <div class="mt-8 p-6 bg-gray-50 rounded-lg">
+       <h3 class="text-xl font-semibold text-gray-700 mb-4">Contoh Konfigurasi Elektron</h3>
+       <div class="grid md:grid-cols-3 gap-4"><button onclick="showConfig('H')" class="config-btn p-4 bg-white rounded-lg shadow hover:shadow-md transition-all duration-300">
+         <div class="text-2xl font-bold text-blue-600">
+          H
+         </div>
+         <div class="text-sm text-gray-600">
+          Hidrogen
+         </div></button> <button onclick="showConfig('C')" class="config-btn p-4 bg-white rounded-lg shadow hover:shadow-md transition-all duration-300">
+         <div class="text-2xl font-bold text-green-600">
+          C
+         </div>
+         <div class="text-sm text-gray-600">
+          Karbon
+         </div></button> <button onclick="showConfig('O')" class="config-btn p-4 bg-white rounded-lg shadow hover:shadow-md transition-all duration-300">
+         <div class="text-2xl font-bold text-red-600">
+          O
+         </div>
+         <div class="text-sm text-gray-600">
+          Oksigen
+         </div></button>
+       </div>
+       <div id="config-display" class="mt-4 p-4 bg-white rounded-lg border-l-4 border-blue-500">
+        <p class="text-gray-600">Pilih unsur di atas untuk melihat konfigurasi elektronnya</p>
+       </div>
+      </div>
+     </div>
+    </section><!-- Jari-jari Atom Section -->
+    <section id="jari-jari" class="content-section hidden">
+     <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+      <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center"><span class="text-4xl mr-3">📏</span> Jari-jari Atom</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+       <div>
+        <h3 class="text-xl font-semibold text-gray-700 mb-4">Definisi</h3>
+        <p class="text-gray-600 mb-4">Jari-jari atom adalah jarak dari inti atom hingga elektron terluar. Jari-jari atom dipengaruhi oleh jumlah kulit elektron dan muatan inti efektif.</p>
+        <h3 class="text-xl font-semibold text-gray-700 mb-4">Tren Periodik</h3>
+        <ul class="list-disc list-inside text-gray-600 space-y-2">
+         <li><strong>Dalam periode:</strong> Jari-jari atom berkurang dari kiri ke kanan</li>
+         <li><strong>Dalam golongan:</strong> Jari-jari atom bertambah dari atas ke bawah</li>
+         <li><strong>Penyebab:</strong> Bertambahnya muatan inti dan jumlah kulit elektron</li>
+        </ul>
+       </div>
+       <div class="flex justify-center items-center"><!-- Atomic Size Comparison -->
+        <div class="space-y-4">
+         <div class="flex items-center space-x-4">
+          <div class="w-12 h-12 bg-blue-400 rounded-full flex items-center justify-center text-white font-bold">
+           Li
+          </div>
+          <div class="w-8 h-8 bg-green-400 rounded-full flex items-center justify-center text-white font-bold text-sm">
+           Be
+          </div>
+          <div class="w-6 h-6 bg-red-400 rounded-full flex items-center justify-center text-white font-bold text-xs">
+           B
+          </div>
+          <div class="w-4 h-4 bg-purple-400 rounded-full flex items-center justify-center text-white font-bold text-xs">
+           C
+          </div>
+         </div>
+         <p class="text-center text-sm text-gray-600">Periode 2: Li → Be → B → C</p>
+         <p class="text-center text-sm text-gray-500">Jari-jari berkurang →</p>
+        </div>
+       </div>
+      </div><!-- Interactive Visualization -->
+      <div class="mt-8 p-6 bg-gradient-to-r from-blue-50 to-purple-50 rounded-lg">
+       <h3 class="text-xl font-semibold text-gray-700 mb-4">Visualisasi Interaktif</h3>
+       <div class="flex justify-center space-x-8">
+        <div class="text-center">
+         <div class="w-20 h-20 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold text-xl mb-2 mx-auto">
+          Na
+         </div>
+         <p class="text-sm font-medium">Natrium</p>
+         <p class="text-xs text-gray-600">Jari-jari: 186 pm</p>
+        </div>
+        <div class="text-center">
+         <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center text-white font-bold text-lg mb-2 mx-auto">
+          Mg
+         </div>
+         <p class="text-sm font-medium">Magnesium</p>
+         <p class="text-xs text-gray-600">Jari-jari: 160 pm</p>
+        </div>
+        <div class="text-center">
+         <div class="w-12 h-12 bg-red-500 rounded-full flex items-center justify-center text-white font-bold mb-2 mx-auto">
+          Cl
+         </div>
+         <p class="text-sm font-medium">Klorin</p>
+         <p class="text-xs text-gray-600">Jari-jari: 99 pm</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- Elektronegativitas Section -->
+    <section id="elektronegativitas" class="content-section hidden">
+     <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+      <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center"><span class="text-4xl mr-3">🧲</span> Elektronegativitas</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+       <div>
+        <h3 class="text-xl font-semibold text-gray-700 mb-4">Pengertian</h3>
+        <p class="text-gray-600 mb-4">Elektronegativitas adalah kemampuan atom untuk menarik elektron dalam ikatan kimia. Skala Pauling adalah skala yang paling umum digunakan.</p>
+        <h3 class="text-xl font-semibold text-gray-700 mb-4">Tren Periodik</h3>
+        <ul class="list-disc list-inside text-gray-600 space-y-2">
+         <li><strong>Dalam periode:</strong> Elektronegativitas meningkat dari kiri ke kanan</li>
+         <li><strong>Dalam golongan:</strong> Elektronegativitas menurun dari atas ke bawah</li>
+         <li><strong>Tertinggi:</strong> Fluor (4.0) - paling elektronegatif</li>
+         <li><strong>Terendah:</strong> Fransium (~0.7) - paling elektropositif</li>
+        </ul>
+       </div>
+       <div class="flex justify-center items-center"><!-- Electronegativity Scale -->
+        <div class="space-y-3">
+         <div class="flex items-center space-x-2">
+          <div class="w-8 h-8 bg-red-600 rounded flex items-center justify-center text-white font-bold text-sm">
+           F
+          </div>
+          <div class="w-32 bg-red-200 h-4 rounded-full">
+           <div class="w-full h-full bg-red-600 rounded-full"></div>
+          </div><span class="text-sm font-medium">4.0</span>
+         </div>
+         <div class="flex items-center space-x-2">
+          <div class="w-8 h-8 bg-orange-500 rounded flex items-center justify-center text-white font-bold text-sm">
+           O
+          </div>
+          <div class="w-32 bg-orange-200 h-4 rounded-full">
+           <div class="w-4/5 h-full bg-orange-500 rounded-full"></div>
+          </div><span class="text-sm font-medium">3.5</span>
+         </div>
+         <div class="flex items-center space-x-2">
+          <div class="w-8 h-8 bg-yellow-500 rounded flex items-center justify-center text-white font-bold text-sm">
+           C
+          </div>
+          <div class="w-32 bg-yellow-200 h-4 rounded-full">
+           <div class="w-3/5 h-full bg-yellow-500 rounded-full"></div>
+          </div><span class="text-sm font-medium">2.5</span>
+         </div>
+         <div class="flex items-center space-x-2">
+          <div class="w-8 h-8 bg-blue-500 rounded flex items-center justify-center text-white font-bold text-sm">
+           Na
+          </div>
+          <div class="w-32 bg-blue-200 h-4 rounded-full">
+           <div class="w-1/4 h-full bg-blue-500 rounded-full"></div>
+          </div><span class="text-sm font-medium">0.9</span>
+         </div>
+        </div>
+       </div>
+      </div><!-- Bonding Example -->
+      <div class="mt-8 p-6 bg-gradient-to-r from-green-50 to-blue-50 rounded-lg">
+       <h3 class="text-xl font-semibold text-gray-700 mb-4">Pengaruh pada Ikatan</h3>
+       <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white p-4 rounded-lg">
+         <h4 class="font-semibold text-gray-700 mb-2">Ikatan Ionik</h4>
+         <div class="flex items-center justify-center space-x-4">
+          <div class="text-center">
+           <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold">
+            Na⁺
+           </div>
+           <p class="text-xs mt-1">EN: 0.9</p>
+          </div>
+          <div class="text-2xl">
+           ⚡
+          </div>
+          <div class="text-center">
+           <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center text-white font-bold">
+            Cl⁻
+           </div>
+           <p class="text-xs mt-1">EN: 3.0</p>
+          </div>
+         </div>
+         <p class="text-sm text-gray-600 mt-2 text-center">Δ EN = 2.1 (Ionik)</p>
+        </div>
+        <div class="bg-white p-4 rounded-lg">
+         <h4 class="font-semibold text-gray-700 mb-2">Ikatan Kovalen</h4>
+         <div class="flex items-center justify-center space-x-4">
+          <div class="text-center">
+           <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center text-white font-bold">
+            C
+           </div>
+           <p class="text-xs mt-1">EN: 2.5</p>
+          </div>
+          <div class="text-2xl">
+           —
+          </div>
+          <div class="text-center">
+           <div class="w-12 h-12 bg-gray-400 rounded-full flex items-center justify-center text-white font-bold">
+            H
+           </div>
+           <p class="text-xs mt-1">EN: 2.1</p>
+          </div>
+         </div>
+         <p class="text-sm text-gray-600 mt-2 text-center">Δ EN = 0.4 (Kovalen)</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- Energi Ionisasi Section -->
+    <section id="energi-ionisasi" class="content-section hidden">
+     <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+      <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center"><span class="text-4xl mr-3">⚡</span> Energi Ionisasi</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+       <div>
+        <h3 class="text-xl font-semibold text-gray-700 mb-4">Definisi</h3>
+        <p class="text-gray-600 mb-4">Energi ionisasi adalah energi minimum yang diperlukan untuk melepaskan elektron terluar dari atom netral dalam fase gas.</p>
+        <div class="bg-blue-50 p-4 rounded-lg mb-4">
+         <p class="text-sm font-mono text-blue-800">X(g) → X⁺(g) + e⁻</p>
+         <p class="text-xs text-blue-600 mt-1">Reaksi ionisasi pertama</p>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-700 mb-4">Tren Periodik</h3>
+        <ul class="list-disc list-inside text-gray-600 space-y-2">
+         <li><strong>Dalam periode:</strong> Energi ionisasi meningkat dari kiri ke kanan</li>
+         <li><strong>Dalam golongan:</strong> Energi ionisasi menurun dari atas ke bawah</li>
+         <li><strong>Faktor:</strong> Muatan inti, jari-jari atom, dan efek perisai</li>
+        </ul>
+       </div>
+       <div class="flex justify-center items-center"><!-- Ionization Energy Chart -->
+        <div class="space-y-4">
+         <h4 class="text-center font-semibold text-gray-700">Energi Ionisasi Pertama (kJ/mol)</h4>
+         <div class="space-y-2">
+          <div class="flex items-center space-x-3">
+           <div class="w-8 h-8 bg-red-500 rounded flex items-center justify-center text-white font-bold text-sm">
+            He
+           </div>
+           <div class="w-40 bg-red-200 h-6 rounded-full relative">
+            <div class="w-full h-full bg-red-500 rounded-full"></div><span class="absolute right-2 top-0 text-xs text-white font-bold leading-6">2372</span>
+           </div>
+          </div>
+          <div class="flex items-center space-x-3">
+           <div class="w-8 h-8 bg-orange-500 rounded flex items-center justify-center text-white font-bold text-sm">
+            F
+           </div>
+           <div class="w-40 bg-orange-200 h-6 rounded-full relative">
+            <div class="w-4/5 h-full bg-orange-500 rounded-full"></div><span class="absolute right-2 top-0 text-xs text-white font-bold leading-6">1681</span>
+           </div>
+          </div>
+          <div class="flex items-center space-x-3">
+           <div class="w-8 h-8 bg-yellow-500 rounded flex items-center justify-center text-white font-bold text-sm">
+            C
+           </div>
+           <div class="w-40 bg-yellow-200 h-6 rounded-full relative">
+            <div class="w-1/2 h-full bg-yellow-500 rounded-full"></div><span class="absolute right-2 top-0 text-xs text-white font-bold leading-6">1086</span>
+           </div>
+          </div>
+          <div class="flex items-center space-x-3">
+           <div class="w-8 h-8 bg-blue-500 rounded flex items-center justify-center text-white font-bold text-sm">
+            Na
+           </div>
+           <div class="w-40 bg-blue-200 h-6 rounded-full relative">
+            <div class="w-1/5 h-full bg-blue-500 rounded-full"></div><span class="absolute right-2 top-0 text-xs text-white font-bold leading-6">496</span>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div><!-- Successive Ionization -->
+      <div class="mt-8 p-6 bg-gradient-to-r from-purple-50 to-pink-50 rounded-lg">
+       <h3 class="text-xl font-semibold text-gray-700 mb-4">Ionisasi Bertingkat</h3>
+       <div class="grid md:grid-cols-2 gap-6">
+        <div>
+         <h4 class="font-semibold text-gray-700 mb-3">Magnesium (Mg)</h4>
+         <div class="space-y-2">
+          <div class="flex justify-between items-center p-2 bg-white rounded"><span class="text-sm">EI₁</span> <span class="font-mono text-sm">738 kJ/mol</span>
+          </div>
+          <div class="flex justify-between items-center p-2 bg-white rounded"><span class="text-sm">EI₂</span> <span class="font-mono text-sm">1451 kJ/mol</span>
+          </div>
+          <div class="flex justify-between items-center p-2 bg-white rounded"><span class="text-sm">EI₃</span> <span class="font-mono text-sm">7733 kJ/mol</span>
+          </div>
+         </div>
+        </div>
+        <div class="flex items-center justify-center">
+         <div class="text-center">
+          <div class="text-6xl mb-2">
+           📈
+          </div>
+          <p class="text-sm text-gray-600">EI₃ &gt;&gt; EI₂ &gt; EI₁</p>
+          <p class="text-xs text-gray-500 mt-1">Lompatan besar pada EI₃<br>
+           (elektron kulit dalam)</p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- Hubungan Sifat Section -->
+    <section id="hubungan" class="content-section hidden">
+     <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+      <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center"><span class="text-4xl mr-3">🔗</span> Hubungan Antar Sifat Periodik</h2><!-- Relationship Matrix -->
+      <div class="grid md:grid-cols-2 gap-8 mb-8">
+       <div class="bg-gradient-to-br from-blue-50 to-indigo-50 p-6 rounded-lg">
+        <h3 class="text-xl font-semibold text-gray-700 mb-4">Hubungan Terbalik</h3>
+        <div class="space-y-4">
+         <div class="flex items-center justify-between p-3 bg-white rounded-lg shadow-sm"><span class="text-sm font-medium">Jari-jari Atom</span> <span class="text-2xl">↕️</span> <span class="text-sm font-medium">Energi Ionisasi</span>
+         </div>
+         <div class="flex items-center justify-between p-3 bg-white rounded-lg shadow-sm"><span class="text-sm font-medium">Jari-jari Atom</span> <span class="text-2xl">↕️</span> <span class="text-sm font-medium">Elektronegativitas</span>
+         </div>
+         <p class="text-xs text-gray-600 text-center">Semakin kecil jari-jari, semakin besar EI dan EN</p>
+        </div>
+       </div>
+       <div class="bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-lg">
+        <h3 class="text-xl font-semibold text-gray-700 mb-4">Hubungan Searah</h3>
+        <div class="space-y-4">
+         <div class="flex items-center justify-between p-3 bg-white rounded-lg shadow-sm"><span class="text-sm font-medium">Energi Ionisasi</span> <span class="text-2xl">↗️</span> <span class="text-sm font-medium">Elektronegativitas</span>
+         </div>
+         <div class="flex items-center justify-between p-3 bg-white rounded-lg shadow-sm"><span class="text-sm font-medium">Muatan Inti</span> <span class="text-2xl">↗️</span> <span class="text-sm font-medium">Daya Tarik Elektron</span>
+         </div>
+         <p class="text-xs text-gray-600 text-center">Kedua sifat meningkat bersamaan</p>
+        </div>
+       </div>
+      </div><!-- Interactive Periodic Trends -->
+      <div class="bg-gradient-to-r from-purple-50 to-pink-50 p-6 rounded-lg">
+       <h3 class="text-xl font-semibold text-gray-700 mb-4">Tren dalam Tabel Periodik</h3>
+       <div class="grid md:grid-cols-2 gap-6">
+        <div>
+         <h4 class="font-semibold text-gray-700 mb-3">Dalam Periode (→)</h4>
+         <div class="space-y-2">
+          <div class="flex items-center justify-between p-2 bg-white rounded"><span class="text-sm">Jari-jari Atom</span> <span class="text-red-600 font-bold">↓ Berkurang</span>
+          </div>
+          <div class="flex items-center justify-between p-2 bg-white rounded"><span class="text-sm">Energi Ionisasi</span> <span class="text-green-600 font-bold">↑ Bertambah</span>
+          </div>
+          <div class="flex items-center justify-between p-2 bg-white rounded"><span class="text-sm">Elektronegativitas</span> <span class="text-green-600 font-bold">↑ Bertambah</span>
+          </div>
+         </div>
+        </div>
+        <div>
+         <h4 class="font-semibold text-gray-700 mb-3">Dalam Golongan (↓)</h4>
+         <div class="space-y-2">
+          <div class="flex items-center justify-between p-2 bg-white rounded"><span class="text-sm">Jari-jari Atom</span> <span class="text-green-600 font-bold">↑ Bertambah</span>
+          </div>
+          <div class="flex items-center justify-between p-2 bg-white rounded"><span class="text-sm">Energi Ionisasi</span> <span class="text-red-600 font-bold">↓ Berkurang</span>
+          </div>
+          <div class="flex items-center justify-between p-2 bg-white rounded"><span class="text-sm">Elektronegativitas</span> <span class="text-red-600 font-bold">↓ Berkurang</span>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div><!-- Explanation -->
+      <div class="mt-8 p-6 bg-gray-50 rounded-lg">
+       <h3 class="text-xl font-semibold text-gray-700 mb-4">Penjelasan Hubungan</h3>
+       <div class="grid md:grid-cols-2 gap-6">
+        <div>
+         <h4 class="font-semibold text-gray-700 mb-2">Faktor Muatan Inti</h4>
+         <p class="text-sm text-gray-600">Semakin besar muatan inti, semakin kuat daya tarik terhadap elektron. Hal ini menyebabkan jari-jari atom mengecil dan energi ionisasi meningkat.</p>
+        </div>
+        <div>
+         <h4 class="font-semibold text-gray-700 mb-2">Faktor Efek Perisai</h4>
+         <p class="text-sm text-gray-600">Elektron dalam kulit yang sama memberikan efek perisai minimal, sedangkan elektron kulit dalam memberikan efek perisai yang signifikan.</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- Penugasan Section -->
+    <section id="penugasan" class="content-section hidden">
+     <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+      <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center"><span class="text-4xl mr-3">📝</span> Penugasan &amp; Tes Formatif</h2><!-- Quiz Section -->
+      <div class="mb-8">
+       <h3 class="text-2xl font-semibold text-gray-700 mb-6">Kuis Interaktif</h3><!-- Question 1 -->
+       <div class="bg-gradient-to-r from-blue-50 to-indigo-50 p-6 rounded-lg mb-6">
+        <h4 class="text-lg font-semibold text-gray-800 mb-4">Soal 1: Tren Jari-jari Atom</h4>
+        <p class="text-gray-700 mb-4">Urutkan unsur-unsur berikut dari jari-jari atom terbesar ke terkecil: Na, Mg, Al, Si</p>
+        <div class="space-y-2 mb-4"><label class="flex items-center space-x-3 cursor-pointer"> <input type="radio" name="q1" value="a" class="text-blue-600"> <span>A. Na &gt; Mg &gt; Al &gt; Si</span> </label> <label class="flex items-center space-x-3 cursor-pointer"> <input type="radio" name="q1" value="b" class="text-blue-600"> <span>B. Si &gt; Al &gt; Mg &gt; Na</span> </label> <label class="flex items-center space-x-3 cursor-pointer"> <input type="radio" name="q1" value="c" class="text-blue-600"> <span>C. Mg &gt; Na &gt; Si &gt; Al</span> </label> <label class="flex items-center space-x-3 cursor-pointer"> <input type="radio" name="q1" value="d" class="text-blue-600"> <span>D. Al &gt; Si &gt; Mg &gt; Na</span> </label>
+        </div><button onclick="checkAnswer(1, 'a')" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors"> Periksa Jawaban </button>
+        <div id="result1" class="mt-3 hidden"></div>
+       </div><!-- Question 2 -->
+       <div class="bg-gradient-to-r from-green-50 to-emerald-50 p-6 rounded-lg mb-6">
+        <h4 class="text-lg font-semibold text-gray-800 mb-4">Soal 2: Elektronegativitas</h4>
+        <p class="text-gray-700 mb-4">Manakah pasangan unsur yang akan membentuk ikatan ionik?</p>
+        <div class="space-y-2 mb-4"><label class="flex items-center space-x-3 cursor-pointer"> <input type="radio" name="q2" value="a" class="text-green-600"> <span>A. C - H (ΔEN = 0.4)</span> </label> <label class="flex items-center space-x-3 cursor-pointer"> <input type="radio" name="q2" value="b" class="text-green-600"> <span>B. Na - Cl (ΔEN = 2.1)</span> </label> <label class="flex items-center space-x-3 cursor-pointer"> <input type="radio" name="q2" value="c" class="text-green-600"> <span>C. N - O (ΔEN = 0.5)</span> </label> <label class="flex items-center space-x-3 cursor-pointer"> <input type="radio" name="q2" value="d" class="text-green-600"> <span>D. S - O (ΔEN = 1.0)</span> </label>
+        </div><button onclick="checkAnswer(2, 'b')" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors"> Periksa Jawaban </button>
+        <div id="result2" class="mt-3 hidden"></div>
+       </div><!-- Question 3 -->
+       <div class="bg-gradient-to-r from-purple-50 to-pink-50 p-6 rounded-lg mb-6">
+        <h4 class="text-lg font-semibold text-gray-800 mb-4">Soal 3: Energi Ionisasi</h4>
+        <p class="text-gray-700 mb-4">Mengapa energi ionisasi ketiga (EI₃) magnesium jauh lebih besar daripada EI₁ dan EI₂?</p>
+        <div class="space-y-2 mb-4"><label class="flex items-center space-x-3 cursor-pointer"> <input type="radio" name="q3" value="a" class="text-purple-600"> <span>A. Elektron ketiga berada di kulit yang sama</span> </label> <label class="flex items-center space-x-3 cursor-pointer"> <input type="radio" name="q3" value="b" class="text-purple-600"> <span>B. Elektron ketiga berada di kulit dalam (kulit pertama)</span> </label> <label class="flex items-center space-x-3 cursor-pointer"> <input type="radio" name="q3" value="c" class="text-purple-600"> <span>C. Muatan inti berkurang</span> </label> <label class="flex items-center space-x-3 cursor-pointer"> <input type="radio" name="q3" value="d" class="text-purple-600"> <span>D. Efek perisai meningkat</span> </label>
+        </div><button onclick="checkAnswer(3, 'b')" class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition-colors"> Periksa Jawaban </button>
+        <div id="result3" class="mt-3 hidden"></div>
+       </div>
+      </div><!-- Interactive Exercise -->
+      <div class="mb-8">
+       <h3 class="text-2xl font-semibold text-gray-700 mb-6">Latihan Interaktif</h3><!-- Drag and Drop Exercise -->
+       <div class="bg-gradient-to-r from-yellow-50 to-orange-50 p-6 rounded-lg mb-6">
+        <h4 class="text-lg font-semibold text-gray-800 mb-4">Latihan 1: Susun Urutan Sifat Periodik</h4>
+        <p class="text-gray-700 mb-4">Susun unsur-unsur periode 3 berikut berdasarkan urutan elektronegativitas (dari rendah ke tinggi):</p>
+        <div class="grid grid-cols-2 gap-6">
+         <div>
+          <h5 class="font-medium text-gray-700 mb-3">Unsur yang tersedia:</h5>
+          <div id="elements-source" class="space-y-2">
+           <div class="element-card bg-white p-3 rounded-lg shadow cursor-move border-2 border-transparent hover:border-blue-300 transition-colors" draggable="true" data-element="Cl" data-en="3.0"><span class="font-bold text-green-600">Cl</span> - Klorin (EN: 3.0)
+           </div>
+           <div class="element-card bg-white p-3 rounded-lg shadow cursor-move border-2 border-transparent hover:border-blue-300 transition-colors" draggable="true" data-element="Na" data-en="0.9"><span class="font-bold text-blue-600">Na</span> - Natrium (EN: 0.9)
+           </div>
+           <div class="element-card bg-white p-3 rounded-lg shadow cursor-move border-2 border-transparent hover:border-blue-300 transition-colors" draggable="true" data-element="Al" data-en="1.5"><span class="font-bold text-gray-600">Al</span> - Aluminium (EN: 1.5)
+           </div>
+           <div class="element-card bg-white p-3 rounded-lg shadow cursor-move border-2 border-transparent hover:border-blue-300 transition-colors" draggable="true" data-element="S" data-en="2.5"><span class="font-bold text-yellow-600">S</span> - Sulfur (EN: 2.5)
+           </div>
+          </div>
+         </div>
+         <div>
+          <h5 class="font-medium text-gray-700 mb-3">Urutan elektronegativitas (rendah → tinggi):</h5>
+          <div id="drop-zone" class="space-y-2 min-h-48 p-4 border-2 border-dashed border-gray-300 rounded-lg">
+           <div class="drop-slot h-12 border border-gray-200 rounded-lg flex items-center justify-center text-gray-400 text-sm" data-position="1">
+            1. Elektronegativitas terendah
+           </div>
+           <div class="drop-slot h-12 border border-gray-200 rounded-lg flex items-center justify-center text-gray-400 text-sm" data-position="2">
+            2.
+           </div>
+           <div class="drop-slot h-12 border border-gray-200 rounded-lg flex items-center justify-center text-gray-400 text-sm" data-position="3">
+            3.
+           </div>
+           <div class="drop-slot h-12 border border-gray-200 rounded-lg flex items-center justify-center text-gray-400 text-sm" data-position="4">
+            4. Elektronegativitas tertinggi
+           </div>
+          </div><button onclick="checkOrder()" class="mt-4 bg-orange-600 text-white px-4 py-2 rounded-lg hover:bg-orange-700 transition-colors"> Periksa Urutan </button>
+          <div id="order-result" class="mt-3 hidden"></div>
+         </div>
+        </div>
+       </div><!-- Configuration Exercise -->
+       <div class="bg-gradient-to-r from-teal-50 to-cyan-50 p-6 rounded-lg">
+        <h4 class="text-lg font-semibold text-gray-800 mb-4">Latihan 2: Tulis Konfigurasi Elektron</h4>
+        <p class="text-gray-700 mb-4">Tuliskan konfigurasi elektron untuk unsur-unsur berikut:</p>
+        <div class="space-y-4">
+         <div class="grid md:grid-cols-2 gap-4">
+          <div><label class="block text-sm font-medium text-gray-700 mb-2">Nitrogen (N, Z=7):</label> <input type="text" id="config-n" placeholder="Contoh: 1s² 2s² 2p³" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent">
+          </div>
+          <div><label class="block text-sm font-medium text-gray-700 mb-2">Neon (Ne, Z=10):</label> <input type="text" id="config-ne" placeholder="Contoh: 1s² 2s² 2p⁶" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent">
+          </div>
+         </div>
+         <div class="grid md:grid-cols-2 gap-4">
+          <div><label class="block text-sm font-medium text-gray-700 mb-2">Fosfor (P, Z=15):</label> <input type="text" id="config-p" placeholder="Tulis konfigurasi elektron" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent">
+          </div>
+          <div><label class="block text-sm font-medium text-gray-700 mb-2">Argon (Ar, Z=18):</label> <input type="text" id="config-ar" placeholder="Tulis konfigurasi elektron" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent">
+          </div>
+         </div><button onclick="checkConfigurations()" class="bg-teal-600 text-white px-6 py-2 rounded-lg hover:bg-teal-700 transition-colors"> Periksa Semua Konfigurasi </button>
+         <div id="config-results" class="mt-3 hidden"></div>
+        </div>
+       </div>
+      </div><!-- Score Display -->
+      <div class="bg-gradient-to-r from-indigo-50 to-purple-50 p-6 rounded-lg">
+       <h3 class="text-2xl font-semibold text-gray-700 mb-4">Skor Pembelajaran</h3>
+       <div class="grid md:grid-cols-3 gap-4">
+        <div class="bg-white p-4 rounded-lg text-center">
+         <div class="text-3xl font-bold text-blue-600" id="quiz-score">
+          0
+         </div>
+         <div class="text-sm text-gray-600">
+          Skor Kuis
+         </div>
+         <div class="text-xs text-gray-500">
+          dari 3 soal
+         </div>
+        </div>
+        <div class="bg-white p-4 rounded-lg text-center">
+         <div class="text-3xl font-bold text-green-600" id="exercise-score">
+          0
+         </div>
+         <div class="text-sm text-gray-600">
+          Skor Latihan
+         </div>
+         <div class="text-xs text-gray-500">
+          dari 2 latihan
+         </div>
+        </div>
+        <div class="bg-white p-4 rounded-lg text-center">
+         <div class="text-3xl font-bold text-purple-600" id="total-score">
+          0%
+         </div>
+         <div class="text-sm text-gray-600">
+          Total Skor
+         </div>
+         <div class="text-xs text-gray-500">
+          keseluruhan
+         </div>
+        </div>
+       </div>
+       <div class="mt-4 text-center"><button onclick="resetAllScores()" class="bg-gray-600 text-white px-4 py-2 rounded-lg hover:bg-gray-700 transition-colors"> Reset Semua Skor </button>
+       </div>
+      </div>
+     </div>
+    </section>
+   </main><!-- Footer -->
+   <footer class="bg-gray-800 text-white py-8 mt-12">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+     <p class="text-lg font-medium mb-2">Sifat Periodik Atom</p>
+     <p class="text-gray-400">Memahami hubungan konfigurasi elektron dengan sifat-sifat atom</p>
+    </div>
+   </footer>
+  </div>
+  <script>
+        // Default configuration
+        const defaultConfig = {
+            main_title: "Sifat Periodik Atom",
+            subtitle: "Memahami Hubungan Konfigurasi Elektron dengan Sifat Atom",
+            intro_text: "Jelajahi bagaimana konfigurasi elektron mempengaruhi jari-jari atom, elektronegativitas, energi ionisasi, dan sifat periodik lainnya"
+        };
+
+        // Navigation functionality
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => {
+                section.classList.add('hidden');
+            });
+            
+            // Show selected section
+            const targetSection = document.getElementById(sectionId);
+            if (targetSection) {
+                targetSection.classList.remove('hidden');
+                targetSection.classList.add('fade-in');
+            }
+            
+            // Update navigation buttons
+            const navButtons = document.querySelectorAll('.nav-btn');
+            navButtons.forEach(btn => {
+                btn.classList.remove('bg-blue-100', 'text-blue-700');
+                btn.classList.add('hover:bg-gray-100');
+            });
+            
+            // Highlight active button
+            event.target.classList.add('bg-blue-100', 'text-blue-700');
+            event.target.classList.remove('hover:bg-gray-100');
+        }
+
+        // Electron configuration examples
+        function showConfig(element) {
+            const configs = {
+                'H': {
+                    name: 'Hidrogen (H)',
+                    atomic: 1,
+                    config: '1s¹',
+                    description: 'Hidrogen memiliki 1 elektron yang mengisi orbital 1s.'
+                },
+                'C': {
+                    name: 'Karbon (C)',
+                    atomic: 6,
+                    config: '1s² 2s² 2p²',
+                    description: 'Karbon memiliki 6 elektron. Kulit pertama terisi penuh (1s²), kulit kedua terisi sebagian (2s² 2p²).'
+                },
+                'O': {
+                    name: 'Oksigen (O)',
+                    atomic: 8,
+                    config: '1s² 2s² 2p⁴',
+                    description: 'Oksigen memiliki 8 elektron. Orbital 2p terisi 4 elektron sesuai aturan Hund.'
+                }
+            };
+            
+            const config = configs[element];
+            const display = document.getElementById('config-display');
+            
+            display.innerHTML = `
+                <h4 class="font-semibold text-lg text-gray-800 mb-2">${config.name}</h4>
+                <p class="text-sm text-gray-600 mb-2">Nomor Atom: ${config.atomic}</p>
+                <p class="font-mono text-lg text-blue-600 mb-3">${config.config}</p>
+                <p class="text-sm text-gray-600">${config.description}</p>
+            `;
+        }
+
+        // Quiz and Exercise functionality
+        let scores = {
+            quiz: 0,
+            exercise: 0,
+            total: 0
+        };
+
+        function checkAnswer(questionNum, correctAnswer) {
+            const selectedAnswer = document.querySelector(`input[name="q${questionNum}"]:checked`);
+            const resultDiv = document.getElementById(`result${questionNum}`);
+            
+            if (!selectedAnswer) {
+                resultDiv.innerHTML = '<div class="p-3 bg-yellow-100 border border-yellow-400 text-yellow-700 rounded-lg">Silakan pilih jawaban terlebih dahulu!</div>';
+                resultDiv.classList.remove('hidden');
+                return;
+            }
+            
+            const isCorrect = selectedAnswer.value === correctAnswer;
+            
+            if (isCorrect) {
+                scores.quiz++;
+                resultDiv.innerHTML = '<div class="p-3 bg-green-100 border border-green-400 text-green-700 rounded-lg"><strong>✅ Benar!</strong> Jawaban Anda tepat.</div>';
+            } else {
+                let explanation = '';
+                if (questionNum === 1) {
+                    explanation = 'Dalam satu periode, jari-jari atom berkurang dari kiri ke kanan karena bertambahnya muatan inti.';
+                } else if (questionNum === 2) {
+                    explanation = 'Ikatan ionik terbentuk ketika perbedaan elektronegativitas (ΔEN) > 1.7. Na-Cl memiliki ΔEN = 2.1.';
+                } else if (questionNum === 3) {
+                    explanation = 'EI₃ Mg sangat besar karena elektron ketiga berada di kulit dalam (1s²) yang lebih dekat dengan inti.';
+                }
+                resultDiv.innerHTML = `<div class="p-3 bg-red-100 border border-red-400 text-red-700 rounded-lg"><strong>❌ Salah.</strong> ${explanation}</div>`;
+            }
+            
+            resultDiv.classList.remove('hidden');
+            updateScores();
+        }
+
+        // Drag and Drop functionality
+        let draggedElement = null;
+        let dropOrder = [];
+
+        function initializeDragAndDrop() {
+            const elements = document.querySelectorAll('.element-card');
+            const dropSlots = document.querySelectorAll('.drop-slot');
+            
+            elements.forEach(element => {
+                element.addEventListener('dragstart', (e) => {
+                    draggedElement = e.target;
+                    e.target.style.opacity = '0.5';
+                });
+                
+                element.addEventListener('dragend', (e) => {
+                    e.target.style.opacity = '1';
+                });
+            });
+            
+            dropSlots.forEach(slot => {
+                slot.addEventListener('dragover', (e) => {
+                    e.preventDefault();
+                    slot.style.backgroundColor = '#e5e7eb';
+                });
+                
+                slot.addEventListener('dragleave', (e) => {
+                    slot.style.backgroundColor = '';
+                });
+                
+                slot.addEventListener('drop', (e) => {
+                    e.preventDefault();
+                    slot.style.backgroundColor = '';
+                    
+                    if (draggedElement && !slot.hasChildNodes() || slot.children.length === 0 || slot.textContent.includes('Elektronegativitas')) {
+                        const position = slot.dataset.position;
+                        const element = draggedElement.dataset.element;
+                        const en = draggedElement.dataset.en;
+                        
+                        slot.innerHTML = `<span class="font-bold">${element}</span> (EN: ${en})`;
+                        slot.classList.add('bg-blue-100', 'text-blue-800');
+                        
+                        dropOrder[position - 1] = { element, en: parseFloat(en) };
+                        
+                        draggedElement.style.display = 'none';
+                    }
+                });
+            });
+        }
+
+        function checkOrder() {
+            const correctOrder = ['Na', 'Al', 'S', 'Cl']; // 0.9, 1.5, 2.5, 3.0
+            const userOrder = dropOrder.map(item => item ? item.element : null);
+            
+            const resultDiv = document.getElementById('order-result');
+            
+            if (userOrder.includes(null) || userOrder.length < 4) {
+                resultDiv.innerHTML = '<div class="p-3 bg-yellow-100 border border-yellow-400 text-yellow-700 rounded-lg">Silakan susun semua unsur terlebih dahulu!</div>';
+                resultDiv.classList.remove('hidden');
+                return;
+            }
+            
+            const isCorrect = JSON.stringify(userOrder) === JSON.stringify(correctOrder);
+            
+            if (isCorrect) {
+                scores.exercise++;
+                resultDiv.innerHTML = '<div class="p-3 bg-green-100 border border-green-400 text-green-700 rounded-lg"><strong>✅ Benar!</strong> Urutan elektronegativitas sudah tepat: Na (0.9) < Al (1.5) < S (2.5) < Cl (3.0)</div>';
+            } else {
+                resultDiv.innerHTML = '<div class="p-3 bg-red-100 border border-red-400 text-red-700 rounded-lg"><strong>❌ Salah.</strong> Urutan yang benar: Na (0.9) < Al (1.5) < S (2.5) < Cl (3.0). Elektronegativitas meningkat dari kiri ke kanan dalam periode.</div>';
+            }
+            
+            resultDiv.classList.remove('hidden');
+            updateScores();
+        }
+
+        function checkConfigurations() {
+            const answers = {
+                'config-n': '1s² 2s² 2p³',
+                'config-ne': '1s² 2s² 2p⁶',
+                'config-p': '1s² 2s² 2p⁶ 3s² 3p³',
+                'config-ar': '1s² 2s² 2p⁶ 3s² 3p⁶'
+            };
+            
+            const userAnswers = {};
+            let correctCount = 0;
+            let resultHTML = '<div class="space-y-2">';
+            
+            Object.keys(answers).forEach(id => {
+                const input = document.getElementById(id);
+                const userAnswer = input.value.trim().replace(/\s+/g, ' ');
+                const correctAnswer = answers[id];
+                
+                userAnswers[id] = userAnswer;
+                
+                const elementName = id.split('-')[1].toUpperCase();
+                
+                if (userAnswer.toLowerCase() === correctAnswer.toLowerCase()) {
+                    correctCount++;
+                    resultHTML += `<div class="p-2 bg-green-100 border border-green-400 text-green-700 rounded"><strong>${elementName}:</strong> ✅ Benar</div>`;
+                } else {
+                    resultHTML += `<div class="p-2 bg-red-100 border border-red-400 text-red-700 rounded"><strong>${elementName}:</strong> ❌ Salah. Jawaban yang benar: ${correctAnswer}</div>`;
+                }
+            });
+            
+            if (correctCount === 4) {
+                scores.exercise++;
+                resultHTML += '<div class="p-3 bg-green-100 border border-green-400 text-green-700 rounded-lg mt-2"><strong>🎉 Sempurna!</strong> Semua konfigurasi elektron benar!</div>';
+            } else {
+                resultHTML += `<div class="p-3 bg-yellow-100 border border-yellow-400 text-yellow-700 rounded-lg mt-2"><strong>Skor:</strong> ${correctCount}/4 benar. Pelajari kembali aturan pengisian elektron.</div>`;
+            }
+            
+            resultHTML += '</div>';
+            
+            const resultDiv = document.getElementById('config-results');
+            resultDiv.innerHTML = resultHTML;
+            resultDiv.classList.remove('hidden');
+            
+            updateScores();
+        }
+
+        function updateScores() {
+            document.getElementById('quiz-score').textContent = scores.quiz;
+            document.getElementById('exercise-score').textContent = scores.exercise;
+            
+            const totalPossible = 5; // 3 quiz + 2 exercises
+            const totalScore = Math.round((scores.quiz + scores.exercise) / totalPossible * 100);
+            document.getElementById('total-score').textContent = totalScore + '%';
+            
+            scores.total = totalScore;
+        }
+
+        function resetAllScores() {
+            scores = { quiz: 0, exercise: 0, total: 0 };
+            
+            // Reset quiz results
+            for (let i = 1; i <= 3; i++) {
+                const resultDiv = document.getElementById(`result${i}`);
+                resultDiv.classList.add('hidden');
+                
+                const radios = document.querySelectorAll(`input[name="q${i}"]`);
+                radios.forEach(radio => radio.checked = false);
+            }
+            
+            // Reset drag and drop
+            const dropSlots = document.querySelectorAll('.drop-slot');
+            dropSlots.forEach((slot, index) => {
+                slot.classList.remove('bg-blue-100', 'text-blue-800');
+                if (index === 0) {
+                    slot.textContent = '1. Elektronegativitas terendah';
+                } else if (index === 3) {
+                    slot.textContent = '4. Elektronegativitas tertinggi';
+                } else {
+                    slot.textContent = `${index + 1}.`;
+                }
+            });
+            
+            const elements = document.querySelectorAll('.element-card');
+            elements.forEach(element => {
+                element.style.display = 'block';
+            });
+            
+            dropOrder = [];
+            document.getElementById('order-result').classList.add('hidden');
+            
+            // Reset configuration inputs
+            ['config-n', 'config-ne', 'config-p', 'config-ar'].forEach(id => {
+                document.getElementById(id).value = '';
+            });
+            document.getElementById('config-results').classList.add('hidden');
+            
+            updateScores();
+        }
+
+        // Initialize drag and drop when page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            initializeDragAndDrop();
+        });
+
+        // Element SDK implementation
+        async function onConfigChange(config) {
+            // Update title
+            const titleElement = document.getElementById('main-title');
+            if (titleElement) {
+                titleElement.textContent = config.main_title || defaultConfig.main_title;
+            }
+            
+            // Update subtitle
+            const subtitleElement = document.getElementById('subtitle');
+            if (subtitleElement) {
+                subtitleElement.textContent = config.subtitle || defaultConfig.subtitle;
+            }
+            
+            // Update intro text
+            const introElement = document.getElementById('intro-text');
+            if (introElement) {
+                introElement.textContent = config.intro_text || defaultConfig.intro_text;
+            }
+        }
+
+        // Initialize Element SDK
+        if (window.elementSdk) {
+            window.elementSdk.init({
+                defaultConfig: defaultConfig,
+                onConfigChange: onConfigChange,
+                mapToCapabilities: (config) => ({
+                    recolorables: [],
+                    borderables: [],
+                    fontEditable: undefined,
+                    fontSizeable: undefined
+                }),
+                mapToEditPanelValues: (config) => new Map([
+                    ["main_title", config.main_title || defaultConfig.main_title],
+                    ["subtitle", config.subtitle || defaultConfig.subtitle],
+                    ["intro_text", config.intro_text || defaultConfig.intro_text]
+                ])
+            });
+        }
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'995db323652cf914',t:'MTc2MTY4ODc2MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
